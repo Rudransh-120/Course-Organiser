@@ -19886,6 +19886,207 @@ const treeData: TreeNode[] = [
                     ],
                   },
                 ],
+              },
+              {
+                id: 'lecture12',
+                name: 'Lecture 12',
+                children: [
+                  {
+                    id: 'video12',
+                    name: 'Full Video Link',
+                    children: [
+                      {
+                        id: 'video12_content',
+                        name: 'Watch Full Video',
+                        url: 'https://www.youtube.com/watch?v=QUM5lCiNeSg&list=PLN7mre4DKmgQ&index=3',
+                      },
+                    ],
+                  },
+                  {
+                    id: 'topics12',
+                    name: 'Class Topics',
+                    children: [
+                      {
+                        id: 'topic12_1',
+                        name: '0:00 - Homework Checking',
+                        url: 'https://www.youtube.com/watch?v=QUM5lCiNeSg&list=PLN7mre4DKmgQ&index=4',
+                      },
+                      {
+                        id: 'topic12_2',
+                        name: '9:01 - Doubt 1',
+                        url: 'https://www.youtube.com/watch?v=QUM5lCiNeSg&list=PLN7mre4DKmgQ&index=4&t=541s',
+                      },
+                      {
+                        id: 'topic12_3',
+                        name: '21:53 - Question 1',
+                        url: 'https://www.youtube.com/watch?v=QUM5lCiNeSg&list=PLN7mre4DKmgQ&index=4&t=1313s',
+                      },
+                      {
+                        id: 'topic12_4',
+                        name: '23:44 - Doubt 2',
+                        url: 'https://www.youtube.com/watch?v=QUM5lCiNeSg&list=PLN7mre4DKmgQ&index=4&t=1424s',
+                      },
+                      {
+                        id: 'topic12_5',
+                        name: '41:18 - Doubt 3',
+                        url: 'https://www.youtube.com/watch?v=QUM5lCiNeSg&list=PLN7mre4DKmgQ&index=4&t=2478s',
+                      }
+                    ]
+                  },
+                  {
+                    id: 'summary12',
+                    name: 'Class Summary',
+                    children: [
+                      {
+                        id: 'summary12_content',
+                        name: 'No Summary available'
+                      },
+                    ],
+                  },
+                  {
+                    id: 'homework12',
+                    name: 'Homework',
+                    children: [
+                      {
+                        id: 'homework12_content',
+                        name: 'View Homework Document',
+                        url: 'https://docs.google.com/document/d/17jA1BSHT85z04T7RsJ-dfVLIKDzKKexXCoc1pS_eppE/edit?tab=t.0'
+                      },
+                    ],
+                  },
+                ],
+              },
+              {
+                id: 'lecture13',
+                name: 'Lecture 13',
+                children: [
+                  {
+                    id: 'video13',
+                    name: 'Full Video Link',
+                    children: [
+                      {
+                        id: 'video13_content',
+                        name: 'Watch Full Video',
+                        url: 'https://www.youtube.com/watch?v=2e1BfjOPhMw&list=PLN7mre4DKmgQ&index=2',
+                      },
+                    ],
+                  },
+                  {
+                    id: 'topics13',
+                    name: 'Class Topics',
+                    children: [
+                      {
+                        id: 'topic13_1',
+                        name: '0:00 - Homework Checking',
+                        url: 'https://www.youtube.com/watch?v=2e1BfjOPhMw&list=PLN7mre4DKmgQ&index=3',
+                      },
+                      {
+                        id: 'topic13_2',
+                        name: '7:03 - Doubt 1',
+                        url: 'https://www.youtube.com/watch?v=2e1BfjOPhMw&list=PLN7mre4DKmgQ&index=3&t=423s',
+                      },
+                      {
+                        id: 'topic13_3',
+                        name: '20:47 - Doubt 2',
+                        url: 'https://www.youtube.com/watch?v=2e1BfjOPhMw&list=PLN7mre4DKmgQ&index=3&t=1247s',
+                      },
+                      {
+                        id: 'topic13_4',
+                        name: '28:19 - Doubt 3',
+                        url: 'https://www.youtube.com/watch?v=2e1BfjOPhMw&list=PLN7mre4DKmgQ&index=3&t=1699s',
+                      },
+                      {
+                        id: 'topic13_5',
+                        name: '34:17 - Doubt 4',
+                        url: 'https://www.youtube.com/watch?v=2e1BfjOPhMw&list=PLN7mre4DKmgQ&index=3&t=2057s',
+                      },
+                      {
+                        id: 'topic13_6',
+                        name: '54:22 - Doubt 5',
+                        url: 'https://www.youtube.com/watch?v=2e1BfjOPhMw&list=PLN7mre4DKmgQ&index=3&t=3262s',
+                      }
+                    ]
+                  },
+                  {
+                    id: 'summary13',
+                    name: 'Class Summary',
+                    children: [
+                      {
+                        id: 'summary13_content',
+                        name: 'No Summary available'
+                      },
+                    ],
+                  },
+                  {
+                    id: 'homework13',
+                    name: 'Homework',
+                    children: [
+                      {
+                        id: 'homework13_content',
+                        name: 'View Homework Document',
+                        url: 'https://docs.google.com/document/d/17tYkgWux5lySaovPee_XnlFh9gZkQEOmA9AxHedqHzw/edit?tab=t.0'
+                      },
+                    ],
+                  },
+                ],
+              },
+              {
+                id: 'lecture14',
+                name: 'Lecture 14',
+                children: [
+                  {
+                    id: 'video14',
+                    name: 'Full Video Link',
+                    children: [
+                      {
+                        id: 'video14_content',
+                        name: 'Watch Full Video',
+                        url: 'https://www.youtube.com/watch?v=bZfJLaEfwiA&list=PLN7mre4DKmgQ&index=1',
+                      },
+                    ],
+                  },
+                  {
+                    id: 'topics14',
+                    name: 'Class Topics',
+                    children: [
+                      {
+                        id: 'topic14_1',
+                        name: '0:00 - Homework Checking',
+                        url: 'https://www.youtube.com/watch?v=bZfJLaEfwiA&list=PLN7mre4DKmgQ&index=2',
+                      },
+                      {
+                        id: 'topic14_2',
+                        name: '17:31 - Doubt 1',
+                        url: 'https://www.youtube.com/watch?v=bZfJLaEfwiA&list=PLN7mre4DKmgQ&index=2&t=1051s',
+                      },
+                      {
+                        id: 'topic14_3',
+                        name: '54:03 - Doubt 2',
+                        url: 'https://www.youtube.com/watch?v=bZfJLaEfwiA&list=PLN7mre4DKmgQ&index=2&t=3243s',
+                      }
+                    ]
+                  },
+                  {
+                    id: 'summary14',
+                    name: 'Class Summary',
+                    children: [
+                      {
+                        id: 'summary14_content',
+                        name: 'No Summary available'
+                      },
+                    ],
+                  },
+                  {
+                    id: 'homework14',
+                    name: 'Homework',
+                    children: [
+                      {
+                        id: 'homework14_content',
+                        name: 'No Homework was assigned'
+                      },
+                    ],
+                  },
+                ],
               }
             ]
           }
@@ -21207,6 +21408,74 @@ const treeData: TreeNode[] = [
                     children: [
                       {
                         id: 'homework17_content',
+                        name: 'No Homework was assigned'
+                      },
+                    ],
+                  },
+                ],
+              },
+              {
+                id: 'lecture18',
+                name: 'Lecture 18',
+                children: [
+                  {
+                    id: 'video18',
+                    name: 'Full Video Link',
+                    children: [
+                      {
+                        id: 'video18_content',
+                        name: 'Watch Full Video',
+                        url: 'https://www.youtube.com/watch?v=1SgF8-B3YWE&list=PL1id2Mcm3077gAbkCbV6ENyTLlWV4xcsg',
+                      },
+                    ],
+                  },
+                  {
+                    id: 'topics18',
+                    name: 'Class Topics',
+                    children: [
+                      {
+                        id: 'topic18_1',
+                        name: '0:00 - Introduction to Buzzbrain',
+                        url: 'https://www.youtube.com/watch?v=1SgF8-B3YWE&list=PL1id2Mcm3077gAbkCbV6ENyTLlWV4xcsg&index=2',
+                      },
+                      {
+                        id: 'topic18_2',
+                        name: '14:03 - Homework checking',
+                        url: 'https://www.youtube.com/watch?v=1SgF8-B3YWE&list=PL1id2Mcm3077gAbkCbV6ENyTLlWV4xcsg&index=2&t=843s',
+                      },
+                      {
+                        id: 'topic18_3',
+                        name: '20:55 - Doubt 1',
+                        url: 'https://www.youtube.com/watch?v=1SgF8-B3YWE&list=PL1id2Mcm3077gAbkCbV6ENyTLlWV4xcsg&index=2&t=1255s',
+                      },
+                      {
+                        id: 'topic18_4',
+                        name: '26:19 - Doubt 2',
+                        url: 'https://www.youtube.com/watch?v=1SgF8-B3YWE&list=PL1id2Mcm3077gAbkCbV6ENyTLlWV4xcsg&index=2&t=1579s',
+                      },
+                      {
+                        id: 'topic18_5',
+                        name: '31:05 - Doubt 3',
+                        url: 'https://www.youtube.com/watch?v=1SgF8-B3YWE&list=PL1id2Mcm3077gAbkCbV6ENyTLlWV4xcsg&index=2&t=1865s',
+                      }
+                    ]
+                  },
+                  {
+                    id: 'summary18',
+                    name: 'Class Summary',
+                    children: [
+                      {
+                        id: 'summary18_content',
+                        name: 'No Summary available'
+                      },
+                    ],
+                  },
+                  {
+                    id: 'homework18',
+                    name: 'Homework',
+                    children: [
+                      {
+                        id: 'homework18_content',
                         name: 'No Homework was assigned'
                       },
                     ],
